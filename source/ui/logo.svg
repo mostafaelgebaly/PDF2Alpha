@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<defs>
+ <linearGradient id="lb" x1="8" y1="15" x2="28" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#5d60f5"/><stop offset="1" stop-color="#3424c8"/></linearGradient>
+ <linearGradient id="lt" x1="4" y1="2" x2="37" y2="25" gradientUnits="userSpaceOnUse"><stop stop-color="#b1c6ff"/><stop offset=".42" stop-color="#8286ff"/><stop offset="1" stop-color="#5546f3"/></linearGradient>
+</defs>
+<path d="M3.9 23.1 17.5 16a5.2 5.2 0 0 1 5 0l13.6 7.1c2.55 1.35 2.55 4.55 0 5.9L22.5 36.2a5.2 5.2 0 0 1-5 0L3.9 29c-2.55-1.35-2.55-4.55 0-5.9Z" fill="url(#lb)"/>
+<path d="M3.9 16.5 17.5 9.4a5.2 5.2 0 0 1 5 0l13.6 7.1c2.55 1.35 2.55 4.55 0 5.9L22.5 29.6a5.2 5.2 0 0 1-5 0L3.9 22.4c-2.55-1.35-2.55-4.55 0-5.9Z" fill="#cdd6ff"/>
+<path d="M3.9 9.9 17.5 2.8a5.2 5.2 0 0 1 5 0l13.6 7.1c2.55 1.35 2.55 4.55 0 5.9L22.5 23a5.2 5.2 0 0 1-5 0L3.9 15.8c-2.55-1.35-2.55-4.55 0-5.9Z" fill="url(#lt)"/>
+<path d="m9 12.9 5.5-2.95 5.5 2.95-5.5 2.95zm11 0 5.5-2.95 5.5 2.95-5.5 2.95z" fill="#fff" fill-opacity=".93"/>
+<path d="M14.5 9.95 20 7l5.5 2.95L20 12.9zm0 5.9L20 12.9l5.5 2.95L20 18.8z" fill="#fff" opacity=".35"/>
+</svg>

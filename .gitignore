@@ -1,0 +1,20 @@
+# Local builds, caches, and package staging
+/target/
+/source/target/
+/cargo/
+/stage/
+/tools/
+/verify/
+/PDF2Alpha-*.zip
+/PDF2Alpha-*.exe
+*.pdb
+*.log
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+.vs/
+Thumbs.db
+.DS_Store
+

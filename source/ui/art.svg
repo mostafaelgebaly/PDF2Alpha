@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 240" class="art" aria-hidden="true">
+<defs>
+ <linearGradient id="paper" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#fdfdff"/><stop offset="1" stop-color="#e6eafd"/></linearGradient>
+ <linearGradient id="fold" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#ccd3f3"/><stop offset="1" stop-color="white"/></linearGradient>
+ <linearGradient id="red" x2=".1" y2="1"><stop stop-color="#ff7b72"/><stop offset=".48" stop-color="#ff5549"/><stop offset="1" stop-color="#ec363a"/></linearGradient>
+ <linearGradient id="blue" x2=".25" y2="1"><stop stop-color="#958bff"/><stop offset=".42" stop-color="#6a61ff"/><stop offset="1" stop-color="#4d3deb"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffb450"/><stop offset="1" stop-color="#ff6357"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#7874ff"/><stop offset="1" stop-color="#b4ceff"/></linearGradient>
+ <linearGradient id="indigo" x2=".25" y2="1"><stop stop-color="#525aff"/><stop offset="1" stop-color="#3132be"/></linearGradient>
+ <linearGradient id="pine" x2="1" y2=".2"><stop stop-color="#16146f"/><stop offset="1" stop-color="#3034aa"/></linearGradient>
+ <linearGradient id="lake" x2=".2" y2="1"><stop stop-color="#c2edff"/><stop offset="1" stop-color="#687efb"/></linearGradient>
+ <pattern id="checker" width="20" height="20" patternUnits="userSpaceOnUse"><path fill="white" d="M0 0h20v20H0z"/><path fill="#e6e9f8" d="M0 0h10v10H0zM10 10h10v10H10z"/></pattern>
+ <filter id="soft" x="-80%" y="-80%" width="280%" height="300%"><feDropShadow dx="1" dy="13" stdDeviation="11" flood-color="#354094" flood-opacity=".18"/><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#33417a" flood-opacity=".13"/></filter>
+ <filter id="badge" x="-80%" y="-80%" width="280%" height="300%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2c2954" flood-opacity=".18"/></filter>
+ <clipPath id="round"><rect width="164" height="128" rx="11"/></clipPath>
+ <path id="tree" d="M0 0 -2 8 -1 7 -4 13 -2 12 -6 18 -3 17 -7 24 -4 23 -8 29H-1V33H1V29H8L4 23 7 24 3 17 6 18 2 12 4 13 1 7 2 8Z"/>
+ <path id="star" d="M0-12Q1.6-2 10 0 1.6 2 0 12-1.6 2-10 0-1.6-2 0-12"/>
+</defs>
+<g fill="#8078ff"><use href="#star" transform="translate(49 90) scale(1.05)"/><use href="#star" transform="translate(322 46) scale(.88)"/><use href="#star" transform="translate(346 59) scale(.48)"/><use href="#star" transform="translate(67 181) scale(.54)"/></g>
+<g fill="#a6a1ff"><circle cx="57" cy="60" r="3.1"/><circle cx="373" cy="115" r="3"/><circle cx="302" cy="25" r="1.8"/><circle cx="95" cy="211" r="2.1"/></g>
+<g transform="translate(81 41) rotate(-12 63 77)">
+ <g filter="url(#soft)">
+ <path d="M13 2H91L126 37V145Q126 158 113 158H13Q0 158 0 145V15Q0 2 13 2Z" fill="#c6ceea" stroke="#b8c3ea"/>
+ <path d="M13 0H91L126 35V142Q126 155 113 155H13Q0 155 0 142V13Q0 0 13 0Z" fill="url(#paper)" stroke="#fff" stroke-width="1.5"/>
+ <path d="M91 0V23Q91 35 103 35H126Z" fill="url(#fold)" filter="url(#badge)"/>
+ </g>
+ <path d="M22 31H67M22 50H88M22 66H103M22 82H75M22 130H85" fill="none" stroke="#d6dcf0" stroke-linecap="round" stroke-width="7"/>
+ <g filter="url(#badge)">
+ <rect x="-9" y="89" width="77" height="38" rx="8" fill="#d93031"/><rect x="-9" y="87" width="77" height="38" rx="8" fill="url(#red)" stroke="#ff998c"/>
+ <text x="29.5" y="114" font-family="Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" letter-spacing=".6">PDF</text>
+ </g>
+</g>
+<g stroke="#7775f1" fill="none" stroke-linecap="round" stroke-width="3.5">
+ <path d="M201 36C213 15 253 15 267 48" stroke-dasharray="2 8"/>
+ <path d="m253 44 15 7 5-16" stroke-linejoin="round"/>
+</g>
+<g transform="translate(186 68) rotate(9 82 64)">
+<g filter="url(#soft)">
+ <rect x="-7" y="-4" width="178" height="142" rx="17" fill="#bbc4ed"/>
+ <rect x="-7" y="-7" width="178" height="142" rx="17" fill="url(#paper)" stroke="white" stroke-width="1.7"/>
+ <g clip-path="url(#round)">
+ <path fill="url(#checker)" d="M0 0h164v128H0z"/>
+ <circle cx="109" cy="45" r="24" fill="url(#sun)"/>
+ <path d="M-8 80 17 55 25 59 51 24 57 24 65 36 71 38 92 61 100 55 115 68 140 42 168 62V130H-4Z" fill="url(#hill)"/>
+ <path d="m32 49 19-25h6l8 12 6 2 16 18-23-15 4 9-13-10-6 4 3-10-9 9Z" fill="#e2e9ff"/>
+ <path d="m50 66 15-12 23 14 11-5 18 9 30-21 20 4v40H30Z" fill="#6465f4"/>
+ <path d="M-5 49 16 64l9-4 35 15 9-3 20 8 26 1 14-9 18-5 24-14v55L-3 111Z" fill="url(#indigo)"/>
+ <path d="M-4 87H166V129H-4Z" fill="url(#lake)"/>
+ <path d="M56 92H105M74 96h37M87 100h39M54 106h41M62 110h27M77 115h36" stroke="#e3eaff" stroke-width="1.4" opacity=".85" stroke-linecap="round"/>
+ <g fill="url(#pine)">
+ <path d="M-5 77Q13 73 30 86L68 97H32L55 104 120 128H-5ZM170 69l-19 7-8 9-30 5 57 5Z"/>
+ <use href="#tree" transform="translate(5 41) scale(1.5)"/><use href="#tree" transform="translate(20 55) scale(1.1)"/><use href="#tree" transform="translate(31 68) scale(.8)"/><use href="#tree" transform="translate(39 76) scale(.5)"/>
+ <use href="#tree" transform="translate(160 43) scale(1.55)"/><use href="#tree" transform="translate(148 60) scale(.85)"/><use href="#tree" transform="translate(141 71) scale(.6)"/>
+ </g>
+ <path d="M79 16q4-1 6 3 3-5 7-5m-18 3m-5 7q3 0 4.5 2.5Q75 23 79 23" stroke="#25256e" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+ <rect x=".5" y=".5" width="163" height="127" rx="11" fill="none" stroke="#2a3574" opacity=".1"/>
+ </g></g>
+ <g filter="url(#badge)">
+ <rect x="97" y="97" width="81" height="38" rx="8" fill="#3821bd"/>
+ <rect x="97" y="95" width="81" height="38" rx="8" fill="url(#blue)" stroke="#a4a0ff"/>
+ <text x="137.5" y="122" font-family="Segoe UI, sans-serif" font-size="22" font-weight="800" fill="white" text-anchor="middle" letter-spacing=".6">PNG</text>
+ </g>
+</g>
+</svg>

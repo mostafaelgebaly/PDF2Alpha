@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+<title>PDF2Alpha · Quick start</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6fb;color:#202339;font:16px/1.58 "Segoe UI",sans-serif}main{max-width:1020px;padding:28px 36px 46px;margin:auto}
+nav,header{display:flex;align-items:center;gap:14px}nav{margin-bottom:28px}nav b{font-size:20px;letter-spacing:-.65px}nav a{font-weight:600;text-decoration:none;color:inherit;font-size:14px}
+nav a:first-of-type{margin-left:auto}nav a:hover,a{color:#483acf;text-decoration:underline;text-underline-offset:4px}
+header,article,details{border-radius:22px;border:1px solid #dfe2ef;background:#fff;overflow:hidden}
+header{padding:38px;background:linear-gradient(115deg,#fff 6%,#eeefff 64%,#dfe4ff)}
+header .art{width:43%;flex-shrink:0}h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.04em}h1{margin:12px 0 16px;font-size:clamp(36px,5.2vw,54px)}
+h2{font-size:26px}h3{font-size:19px;margin:14px 0 8px}p{margin:10px 0 0;color:#515873}small{color:#5142dc;letter-spacing:.12em;font-weight:700;font-size:12px}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}article,details{padding:25px}
+ol{padding-left:23px}li{padding:4px 0}li::marker{font-weight:700;color:#5142dc}
+blockquote{background:#f1f1ff;border-left:4px solid #695ff2;color:#2b2969;border-radius:0 14px 14px 0;padding:18px;margin:12px 0;font-weight:600}
+code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+summary{font-weight:650;cursor:pointer}details{margin-top:16px;padding:19px 24px}
+footer{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px;margin:24px 0}footer span{margin-right:auto;color:#555d7b}a:focus-visible,summary:focus-visible{outline:3px solid #6355f0;outline-offset:3px}
+@media(max-width:760px){main{padding:20px}header{padding:26px;flex-direction:column-reverse;align-items:start}header .art{width:65%;margin:auto}section{grid-template-columns:1fr}nav a:first-of-type{display:none}nav a:last-child{margin-left:auto}}
+@media print{main{padding:0}article,header{break-inside:avoid}nav a{display:none}details{break-inside:avoid}}
+</style>
+<main>
+<nav>{{logo}}<b>PDF2Alpha</b><a href="#first">First export</a><a href="#codex">Use with Codex</a></nav>
+<header><div><small>QUICK START &nbsp; / &nbsp; WINDOWS X64</small><h1>From PDF to transparent PNG.</h1><p>Start with a sample or drop your own files into PDF2Alpha. The desktop converter runs locally and works without an AI account.</p></div>{{art}}</header>
+<section id="first">
+<article><small>01 &nbsp; / &nbsp; OPEN</small><h3>Pick your pages</h3><p>Open PDF2Alpha from Start. Choose <b>Try a sample PDF</b> or drag in several PDFs. Choose all pages or enter a range like <b>1,3-5</b>.</p></article>
+<article><small>02 &nbsp; / &nbsp; PREVIEW</small><h3>Keep the proportions</h3><p>Choose <b>Full HD</b> or <b>4K UHD</b> and leave <b>Fit to page</b> on. Check the actual dimensions below the preview. Exact size adds transparent margins when needed.</p></article>
+<article><small>03 &nbsp; / &nbsp; SAVE</small><h3>Export your PNGs</h3><p>Choose the destination and select <b>Export PNGs</b>. Save everything in one folder for names like <b>Plan_01.png</b>. Existing images are protected.</p></article>
+</section>
+<article id="codex">
+<small>OPTIONAL &nbsp; / &nbsp; MCP</small><h2 style="margin-top:10px">Let Codex handle a batch</h2>
+<ol>
+<li>Select <b>Connect to Codex (MCP)</b> during setup or find <b>Connect PDF2Alpha to Codex</b> in Start. Confirm the prompt if you want to enable the tools.</li>
+<li>Restart your own Codex app and open a new conversation. Use a PDF stored on your computer. Include its full path in your request.</li>
+<li>Review the tool requests in Codex. Try a prompt like this.</li>
+</ol>
+<blockquote>Use PDF2Alpha to inspect my PDF, preview page 1, then export pages 1–3 at 4K with quality 3. Keep the page proportions and save everything in one folder.</blockquote>
+<p>The MCP server runs on your computer when your client starts it. The client can receive document paths, metadata and requested page previews, which it may send to its AI provider. Only connect clients you trust.</p>
+<p>To disconnect, choose <b>Disconnect PDF2Alpha from Codex</b> in Start and restart Codex. Custom configurations stay under your control.</p>
+</article>
+<details><summary>Why does the background still look white?</summary><p>Empty PDF areas are transparent. Check against the dark preview background. If a page contains a painted background, try <b>Remove solid page fill</b>. This can hide a simple full-page rectangle. It preserves white pixels within a photograph or scan.</p></details>
+<details><summary>Portable ZIP and other MCP clients</summary>
+<p>Extract the entire ZIP to a permanent folder and open <b>PDF2Alpha.exe</b>. Keep the engine folder beside it. If you use the portable edition, run <code>.\engine\pdf2alpha-mcp.exe --connect-ui</code> from PowerShell in that folder for Codex. Use <code>--disconnect-ui</code> before moving or deleting the folder.</p>
+<p>For a local stdio MCP client, choose the full path to <code>engine\pdf2alpha-mcp.exe</code> as its command with no arguments. To print a JSON example for the current location, run <code>.\engine\pdf2alpha-mcp.exe --client-config</code>. Merge only the PDF2Alpha entry into your client's settings.</p>
+<p>Available tools include <code>inspect_pdf</code>, <code>preview_pdf</code>, <code>export_png</code> and <code>open_pdf2alpha</code>. They accept absolute Windows drive paths to local PDFs.</p>
+</details>
+<details><summary>Requirements, connection issues and removal</summary>
+<p>Use Windows 10 or 11 x64 with Microsoft Edge WebView2 Runtime. Setup downloads the runtime from Microsoft if needed. For the portable edition you can <a href="https://developer.microsoft.com/microsoft-edge/webview2/">get WebView2 from Microsoft</a>.</p>
+<p>Connecting adds a managed entry to <code>config.toml</code> in your Codex home. Existing custom entries are preserved. If a connection already exists or your organization manages Codex settings, check your MCP settings before trying again. See the <a href="https://developers.openai.com/codex/mcp/">Codex MCP guide</a>.</p>
+<p>To remove the installed app, close connected clients and PDF2Alpha, then uninstall PDF2Alpha in Windows Settings. Your PDFs, exported images and app preferences are kept. If you configured a client manually, remove that entry yourself.</p></details>
+<footer><span>PDF2Alpha 2.1 &nbsp; · &nbsp; Windows x64</span><a href="README.md">Command-line reference</a><a href="licenses/">Third-party notices</a></footer>
+</main></html>
